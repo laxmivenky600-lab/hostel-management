@@ -1,0 +1,30 @@
+{
+  "name": "hostel-management-backend",
+  "version": "1.0.0",
+  "description": "Simple Hostel Management System Backend (Express + MySQL)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node src/db/initDb.js",
+    "db:migrate": "node src/db/migrate.js",
+    "db:seed": "node src/db/seedAdmin.js",
+    "test": "node --test tests/*.test.js",
+    "test:integration": "node --test --test-concurrency=1 integration/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.5",
+    "node-cron": "^3.0.3"
+  }
+}
